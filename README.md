@@ -1,10 +1,10 @@
-# AI GPU Commerce Agent Platform
+# AI GPU 电子商务代理平台
 
-基于 **LangGraph 多 Agent 编排** 的显卡电商演示平台：覆盖售前推荐、知识库 RAG 客服、订单退款、改址与付款后地址审核、模拟钱包支付等流程。适合作为 **LLM / Agent 方向实习作品** 展示。
+基于 LangGraph 多 Agent 编排 的显卡电商演示平台：覆盖售前推荐、知识库 RAG 客服、订单退款、改址与付款后地址审核、模拟钱包支付等流程。适合作为 LLM / Agent 方向实习作品 展示。
 
-> **声明**：本项目为演示环境，支付与钱包均为模拟逻辑，非真实交易。
 
 ---
+
 
 ## 项目介绍
 
@@ -14,13 +14,14 @@
 
 | 模块 | 说明 |
 |------|------|
-| 智能客服编排 | 规则 + LLM 意图分类 → 推荐 / 退款 / 改址 / 分类 RAG / 通用对话 |
-| 商家知识库 RAG | 内置 + 商家上传文档，按 `doc_type` 分分类检索 |
-| 改址 & 付款后审核 | 地址格式校验、知识库运费/偏远规则、聊天内补运费 |
+| 智能客服编排 | 规则 + LLM 意图分类 → 推荐 / 退款 / 改地址 / 分类 RAG / 通用对话 |
+| 商家知识库 RAG | 内置 + 商家上传文档，按 `doc_type` 分类检索 |
+| 改地址 & 付款后审核 | 地址格式校验、知识库运费/偏远规则、聊天内补运费 |
 | 退款 Agent | 订单状态、信用分、政策校验的自动化退款流程 |
 | 数据层 | PostgreSQL（优先）+ JSON 文件回退 |
 
 ---
+
 
 ## 技术栈
 
@@ -28,56 +29,57 @@
 |------|------|
 | 前端 | Next.js (App Router)、TypeScript、Tailwind CSS、shadcn/ui |
 | 后端 | FastAPI、Pydantic、SQLAlchemy |
-| Agent | LangGraph、LangChain、DeepSeek API（OpenAI 兼容） |
+| 代理 | LangGraph、LangChain、DeepSeek API（OpenAI 兼容） |
 | 向量库 | ChromaDB（持久化本地目录） |
 | 数据库 | PostgreSQL 16；不可用时回退 JSON |
 | 部署 | Docker Compose（`postgres` / `backend` / `frontend`） |
 
 ---
 
+
 ## 系统架构
 
-```mermaid
-flowchart TB
-  subgraph client [Browser]
+```美人鱼
+流程图 TB
+  子图客户端 [浏览器]
     Web[Next.js 商城 + 客服浮窗]
-    Merchant[商家后台]
-  end
+    商家后台
+  结束
 
-  subgraph fe [Frontend :3000]
-    Rewrite["/api/* → 后端代理"]
-  end
+  子图 fe [前端 :3000]
+    重写[""/api/* → 后端代理"']
+  结束
 
-  subgraph be [Backend :8000]
+  子图是 [Backend :8000]
     API[FastAPI /api/v1]
-    Orch[Orchestrator LangGraph]
-    Svc[业务 Services]
+    Orch[编排器 LangGraph]
+    Svc[业务服务]
     RAG[Chroma RAG]
-  end
+  结束
 
-  subgraph data [Data]
+  子图数据 [数据]
     PG[(PostgreSQL)]
     JSON[JSON 回退文件]
     Chroma[(ChromaDB)]
-  end
+  结束
 
-  Web --> Rewrite
-  Merchant --> Rewrite
-  Rewrite --> API
+  网页 --> 重写
+  商家 --> 重写
+  重写 --> API
   API --> Orch
-  API --> Svc
+  API --> 服务
   Orch --> Svc
-  Svc --> RAG
-  Svc --> PG
-  Svc --> JSON
-  RAG --> Chroma
+  服务 --> RAG
+  服务 --> PG
+  服务 --> JSON
+  RAG --> 颜色
 ```
 
 **仓库结构**
 
 ```
 ├── frontend/          # Next.js 用户端 + 商家端
-├── backend/
+│── 后端/
 │   ├── app/
 │   │   ├── agents/    # LangGraph Agent（编排、推荐、退款）
 │   │   ├── api/       # REST API
@@ -190,8 +192,6 @@ copy backend\.env.example backend\.env
 # 编辑 backend\.env：DEEPSEEK_API_KEY、JWT_SECRET、MERCHANT_PASSWORD 等
 ```
 
-**切勿将 `backend/.env` 提交到 Git。**
-
 ### 2. 方式 A：Docker 全栈
 
 ```powershell
@@ -202,12 +202,6 @@ docker compose up -d --build
 - API 文档：http://localhost:8000/docs  
 
 ### 3. 方式 B：本地分别启动
-
-**PostgreSQL（可选）**
-
-```powershell
-docker compose up -d postgres
-```
 
 **后端**
 
