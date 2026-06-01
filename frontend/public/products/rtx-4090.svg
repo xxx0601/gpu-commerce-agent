@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1e293b"/>
+  <rect x="40" y="80" width="320" height="120" rx="8" fill="#334155" stroke="#76b900" stroke-width="3"/>
+  <text x="200" y="155" text-anchor="middle" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="22" font-weight="bold">RTX 4090</text>
+  <text x="200" y="200" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14">24GB GDDR6X</text>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "cat-benchmarks",
+      "name": "售前推荐与性能跑分",
+      "doc_type": "benchmarks",
+      "description": "跑分、游戏帧数、电源搭配等售前咨询资料",
+      "is_builtin": true,
+      "created_at": "2026-05-29T08:51:02.479031+00:00",
+      "keywords": "跑分,3dmark,鲁大师,帧数,fps,游戏帧数,电源瓦数"
+    },
+    {
+      "id": "cat-warranty",
+      "name": "保修政策与售后条例",
+      "doc_type": "warranty",
+      "description": "质保年限、送保方式、退换货规则",
+      "is_builtin": true,
+      "created_at": "2026-05-29T08:51:02.479031+00:00",
+      "keywords": "保修,质保,正品,七天无理由,退换货,送保,防拆"
+    },
+    {
+      "id": "cat-logistics",
+      "name": "发货与物流说明",
+      "doc_type": "logistics",
+      "description": "快递公司、截单时间、偏远地区运费",
+      "is_builtin": true,
+      "created_at": "2026-05-29T08:51:02.479031+00:00",
+      "keywords": "发货,快递,物流,几天到,顺丰,截单,运费,包邮"
+    },
+    {
+      "id": "cat-tech-support",
+      "name": "常见装机故障排查",
+      "doc_type": "tech_support",
+      "description": "黑屏、驱动、风扇启停等售后技术支持",
+      "is_builtin": true,
+      "created_at": "2026-05-29T08:51:02.479031+00:00",
+      "keywords": "黑屏,点不亮,驱动,风扇,装机,故障,花屏,啸叫,不转"
+    },
+    {
+      "id": "cat-promotion",
+      "name": "优惠活动",
+      "doc_type": "promotion",
+      "description": "满减、折扣、限时促销、优惠券等活动说明",
+      "is_builtin": true,
+      "created_at": "2026-05-29T10:16:48.027979+00:00",
+      "keywords": "优惠,促销,活动,打折,折扣,满减,降价,特价,便宜,优惠券,立减,秒杀,618,双十一"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-c5f22d88c26c",
+      "category_id": "cat-logistics",
+      "category_name": "发货与物流说明",
+      "doc_type": "logistics",
+      "filename": "运费.txt",
+      "status": "active",
+      "chunk_count": 1,
+      "error_message": null,
+      "uploaded_at": "2026-05-30T10:41:09.057317Z",
+      "updated_at": "2026-06-01T07:49:20.537289+00:00",
+      "file_path": "D:\\cursorproject\\backend\\app\\data\\knowledge_uploads\\doc-c5f22d88c26c.txt"
+    }
+  ]
+}

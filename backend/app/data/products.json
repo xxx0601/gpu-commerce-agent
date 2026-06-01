@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rtx-4090",
+    "name": "NVIDIA GeForce RTX 4090",
+    "brand": "NVIDIA",
+    "price": 12999,
+    "currency": "CNY",
+    "vram_gb": 24,
+    "image_url": "/products/rtx-4090.svg",
+    "description": "旗舰级 Ada Lovelace 显卡，适合 4K 游戏、AI 训练与 3D 渲染。",
+    "specs": {
+      "cuda_cores": 16384,
+      "boost_clock_mhz": 2520,
+      "memory_type": "GDDR6X",
+      "tdp_w": 450
+    }
+  },
+  {
+    "id": "rtx-4080-super",
+    "name": "NVIDIA GeForce RTX 4080 SUPER",
+    "brand": "NVIDIA",
+    "price": 8099,
+    "currency": "CNY",
+    "vram_gb": 16,
+    "image_url": "/products/rtx-4080-super.svg",
+    "description": "高性能 4K 游戏显卡，兼顾创作与本地大模型推理。",
+    "specs": {
+      "cuda_cores": 10240,
+      "boost_clock_mhz": 2550,
+      "memory_type": "GDDR6X",
+      "tdp_w": 320
+    }
+  },
+  {
+    "id": "rtx-4070-super",
+    "name": "NVIDIA GeForce RTX 4070 SUPER",
+    "brand": "NVIDIA",
+    "price": 4899,
+    "currency": "CNY",
+    "vram_gb": 12,
+    "image_url": "/products/rtx-4070-super.svg",
+    "description": "2K 高刷游戏甜点卡，功耗与性能平衡出色。",
+    "specs": {
+      "cuda_cores": 7168,
+      "boost_clock_mhz": 2475,
+      "memory_type": "GDDR6X",
+      "tdp_w": 220
+    }
+  },
+  {
+    "id": "rx-7900-xtx",
+    "name": "AMD Radeon RX 7900 XTX",
+    "brand": "AMD",
+    "price": 7299,
+    "currency": "CNY",
+    "vram_gb": 24,
+    "image_url": "/products/rx-7900-xtx.svg",
+    "description": "大显存 RDNA 3 旗舰，适合高分辨率游戏与内容创作。",
+    "specs": {
+      "compute_units": 96,
+      "game_clock_mhz": 2300,
+      "memory_type": "GDDR6",
+      "tdp_w": 355
+    }
+  },
+  {
+    "id": "rx-7800-xt",
+    "name": "AMD Radeon RX 7800 XT",
+    "brand": "AMD",
+    "price": 3699,
+    "currency": "CNY",
+    "vram_gb": 16,
+    "image_url": "/products/rx-7800-xt.svg",
+    "description": "主流 2K 游戏优选，16GB 显存应对未来游戏更从容。",
+    "specs": {
+      "compute_units": 60,
+      "game_clock_mhz": 2124,
+      "memory_type": "GDDR6",
+      "tdp_w": 263
+    }
+  },
+  {
+    "id": "rtx-4060-ti",
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "brand": "NVIDIA",
+    "price": 3199,
+    "currency": "CNY",
+    "vram_gb": 8,
+    "image_url": "/products/rtx-4060-ti.svg",
+    "description": "入门级光追与 DLSS 3，适合 1080P 主流玩家。",
+    "specs": {
+      "cuda_cores": 4352,
+      "boost_clock_mhz": 2535,
+      "memory_type": "GDDR6",
+      "tdp_w": 160
+    }
+  }
+]

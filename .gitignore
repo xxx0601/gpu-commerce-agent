@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Vector DB (generated at runtime)
+backend/data/chroma/
+backend/app/data/chroma/
+
+# Runtime / local business data (JSON fallback mode)
+backend/app/data/orders.json
+backend/app/data/users.json
+backend/app/data/chat_sessions.json
+backend/app/data/ai_metrics.json
+backend/app/data/knowledge_uploads/
+backend/data/chat_sessions.json
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

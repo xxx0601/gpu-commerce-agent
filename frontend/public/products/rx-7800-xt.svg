@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1c1917"/>
+  <rect x="40" y="80" width="320" height="120" rx="8" fill="#292524" stroke="#ed1c24" stroke-width="3"/>
+  <text x="200" y="155" text-anchor="middle" fill="#fafaf9" font-family="system-ui,sans-serif" font-size="22" font-weight="bold">RX 7800 XT</text>
+  <text x="200" y="200" text-anchor="middle" fill="#a8a29e" font-family="system-ui,sans-serif" font-size="14">16GB GDDR6</text>
+</svg>
